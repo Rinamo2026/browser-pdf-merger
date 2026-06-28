@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+
+# editor / OS
+.DS_Store
+*.log
+.vscode/
+.idea/
+
+# project internal (not published)
+memory/
+CLAUDE.md
+.claude/
+
+# env
+.env
+.env.local

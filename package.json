@@ -1,0 +1,19 @@
+{
+  "name": "browser-pdf-merger",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "ブラウザ完結のPDF順次結合ツール（D&Dで並び替え・ローカル処理・将来分割対応）",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@pdfme/pdf-lib": "^6.1.5"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}
